@@ -12,8 +12,8 @@ public class EnUsProvider extends LanguageProvider {
 
     @Override
     protected void addTranslations() {
-        addBlock(MusBlocks.SCAFF, "Scaff");
-        add("key.moreusefulscaffolding.name", "Remove Scaff block");
+        addBlock(MusBlocks.SCAFF, "Enhanced Scaffolding");
+        add("key.moreusefulscaffolding.name", "Remove Enhanced Scaffolding");
         add("key.moreusefulscaffolding.category", "More Useful Scaffolding");
     }
 }

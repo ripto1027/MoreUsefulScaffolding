@@ -10,7 +10,6 @@ import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.ScaffoldingBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import stan.ripto.moreusefulscaffolding.blocks.MusBlocks;
 import stan.ripto.moreusefulscaffolding.blocks.ScaffBlock;
@@ -29,7 +28,14 @@ public class ScaffBlockItem extends BlockItem {
         BlockState blockstate = level.getBlockState(blockpos);
         Block block = this.getBlock();
         if (!blockstate.is(block)) {
-            return ScaffBlock.getDistance(level, blockpos) == ScaffBlock.STABILITY_MAX_DISTANCE ? null : context;
+            if (ScaffBlock.getDistance(level, blockpos) == ScaffBlock.STABILITY_MAX_DISTANCE) {
+                for (Direction direction : Direction.Plane.HORIZONTAL) {
+                    if (level.getBlockState(blockpos.relative(direction)).is(MusBlocks.SCAFF.get())) {
+                        return null;
+                    }
+                }
+            }
+            return context;
         } else {
             Direction direction;
             if (context.isSecondaryUseActive()) {

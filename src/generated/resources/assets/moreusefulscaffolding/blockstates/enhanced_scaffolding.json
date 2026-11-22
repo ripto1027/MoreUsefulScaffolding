@@ -1,1540 +1,1540 @@
 {
   "variants": {
     "bottom=false,broken=false,scaff_distance=0,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=0,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=1,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=1,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=10,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=10,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=11,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=11,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=12,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=12,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=13,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=13,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=14,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=14,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=15,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=15,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=16,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=16,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=17,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=17,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=18,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=18,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=19,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=19,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=2,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=2,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=20,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=20,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=21,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=21,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=22,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=22,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=23,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=23,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=24,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=24,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=25,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=25,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=26,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=26,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=27,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=27,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=28,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=28,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=29,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=29,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=3,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=3,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=30,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=30,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=31,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=31,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=32,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=32,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=33,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=33,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=34,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=34,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=35,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=35,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=36,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=36,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=37,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=37,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=38,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=38,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=39,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=39,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=4,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=4,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=40,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=40,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=41,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=41,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=42,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=42,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=43,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=43,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=44,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=44,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=45,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=45,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=46,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=46,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=47,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=47,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=48,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=48,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=49,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=49,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=5,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=5,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=50,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=50,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=51,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=51,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=52,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=52,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=53,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=53,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=54,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=54,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=55,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=55,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=56,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=56,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=57,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=57,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=58,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=58,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=59,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=59,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=6,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=6,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=60,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=60,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=61,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=61,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=62,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=62,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=63,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=63,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=7,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=7,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=8,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=8,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=9,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=false,scaff_distance=9,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=0,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=0,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=1,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=1,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=10,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=10,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=11,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=11,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=12,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=12,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=13,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=13,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=14,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=14,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=15,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=15,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=16,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=16,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=17,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=17,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=18,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=18,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=19,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=19,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=2,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=2,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=20,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=20,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=21,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=21,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=22,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=22,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=23,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=23,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=24,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=24,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=25,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=25,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=26,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=26,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=27,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=27,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=28,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=28,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=29,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=29,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=3,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=3,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=30,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=30,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=31,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=31,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=32,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=32,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=33,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=33,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=34,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=34,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=35,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=35,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=36,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=36,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=37,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=37,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=38,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=38,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=39,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=39,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=4,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=4,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=40,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=40,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=41,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=41,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=42,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=42,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=43,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=43,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=44,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=44,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=45,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=45,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=46,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=46,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=47,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=47,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=48,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=48,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=49,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=49,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=5,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=5,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=50,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=50,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=51,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=51,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=52,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=52,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=53,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=53,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=54,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=54,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=55,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=55,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=56,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=56,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=57,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=57,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=58,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=58,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=59,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=59,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=6,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=6,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=60,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=60,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=61,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=61,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=62,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=62,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=63,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=63,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=7,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=7,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=8,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=8,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=9,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=false,broken=true,scaff_distance=9,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding"
     },
     "bottom=true,broken=false,scaff_distance=0,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=0,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=1,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=1,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=10,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=10,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=11,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=11,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=12,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=12,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=13,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=13,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=14,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=14,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=15,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=15,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=16,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=16,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=17,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=17,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=18,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=18,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=19,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=19,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=2,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=2,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=20,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=20,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=21,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=21,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=22,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=22,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=23,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=23,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=24,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=24,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=25,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=25,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=26,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=26,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=27,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=27,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=28,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=28,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=29,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=29,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=3,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=3,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=30,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=30,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=31,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=31,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=32,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=32,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=33,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=33,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=34,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=34,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=35,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=35,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=36,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=36,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=37,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=37,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=38,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=38,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=39,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=39,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=4,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=4,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=40,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=40,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=41,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=41,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=42,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=42,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=43,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=43,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=44,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=44,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=45,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=45,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=46,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=46,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=47,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=47,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=48,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=48,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=49,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=49,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=5,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=5,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=50,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=50,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=51,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=51,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=52,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=52,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=53,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=53,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=54,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=54,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=55,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=55,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=56,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=56,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=57,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=57,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=58,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=58,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=59,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=59,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=6,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=6,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=60,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=60,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=61,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=61,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=62,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=62,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=63,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=63,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=7,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=7,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=8,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=8,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=9,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=false,scaff_distance=9,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=0,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=0,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=1,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=1,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=10,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=10,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=11,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=11,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=12,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=12,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=13,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=13,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=14,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=14,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=15,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=15,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=16,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=16,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=17,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=17,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=18,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=18,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=19,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=19,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=2,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=2,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=20,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=20,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=21,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=21,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=22,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=22,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=23,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=23,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=24,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=24,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=25,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=25,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=26,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=26,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=27,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=27,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=28,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=28,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=29,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=29,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=3,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=3,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=30,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=30,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=31,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=31,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=32,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=32,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=33,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=33,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=34,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=34,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=35,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=35,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=36,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=36,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=37,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=37,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=38,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=38,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=39,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=39,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=4,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=4,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=40,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=40,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=41,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=41,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=42,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=42,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=43,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=43,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=44,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=44,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=45,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=45,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=46,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=46,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=47,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=47,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=48,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=48,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=49,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=49,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=5,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=5,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=50,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=50,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=51,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=51,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=52,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=52,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=53,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=53,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=54,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=54,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=55,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=55,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=56,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=56,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=57,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=57,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=58,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=58,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=59,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=59,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=6,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=6,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=60,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=60,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=61,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=61,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=62,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=62,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=63,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=63,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=7,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=7,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=8,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=8,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=9,waterlogged=false": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     },
     "bottom=true,broken=true,scaff_distance=9,waterlogged=true": {
-      "model": "moreusefulscaffolding:block/scaff_unstable"
+      "model": "moreusefulscaffolding:block/enhanced_scaffolding_unstable"
     }
   }
 }

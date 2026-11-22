@@ -11,11 +11,11 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "moreusefulscaffolding:scaff"
+          "name": "moreusefulscaffolding:enhanced_scaffolding"
         }
       ],
       "rolls": 1.0
     }
   ],
-  "random_sequence": "moreusefulscaffolding:blocks/scaff"
+  "random_sequence": "moreusefulscaffolding:blocks/enhanced_scaffolding"
 }

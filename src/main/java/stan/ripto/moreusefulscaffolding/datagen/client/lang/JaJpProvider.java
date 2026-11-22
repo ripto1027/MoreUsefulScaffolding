@@ -12,8 +12,8 @@ public class JaJpProvider extends LanguageProvider {
 
     @Override
     protected void addTranslations() {
-        addBlock(MusBlocks.SCAFF, "超足場");
-        add("key.moreusefulscaffolding.name", "超足場ブロックを壊す");
+        addBlock(MusBlocks.SCAFF, "強化足場");
+        add("key.moreusefulscaffolding.name", "強化足場を壊す");
         add("key.moreusefulscaffolding.category", "More Useful Scaffolding");
     }
 }

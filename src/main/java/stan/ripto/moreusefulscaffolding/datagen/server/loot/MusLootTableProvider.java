@@ -1,6 +1,5 @@
 package stan.ripto.moreusefulscaffolding.datagen.server.loot;
 
-import net.minecraft.data.DataGenerator;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.loot.BlockLootSubProvider;
 import net.minecraft.data.loot.LootTableProvider;

@@ -12,6 +12,6 @@ public class MusItemModelProvider extends ItemModelProvider {
 
     @Override
     protected void registerModels() {
-        withExistingParent("scaff", modLoc("block/scaff"));
+        withExistingParent("enhanced_scaffolding", modLoc("block/enhanced_scaffolding"));
     }
 }

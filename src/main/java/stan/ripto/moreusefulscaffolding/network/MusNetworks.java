@@ -13,12 +13,22 @@ public class MusNetworks {
     );
 
     public static void register() {
+        int id = -1;
+
         CHANNEL.registerMessage(
-                0,
-                ScaffUsePacket.class,
-                ScaffUsePacket::encode,
-                ScaffUsePacket::decode,
-                ScaffUsePacket::handle
+                ++id,
+                DownTogglePacket.class,
+                DownTogglePacket::encode,
+                DownTogglePacket::decode,
+                DownTogglePacket::handle
+        );
+
+        CHANNEL.registerMessage(
+                ++id,
+                DownSyncPacket.class,
+                DownSyncPacket::encode,
+                DownSyncPacket::decode,
+                DownSyncPacket::handle
         );
     }
 }

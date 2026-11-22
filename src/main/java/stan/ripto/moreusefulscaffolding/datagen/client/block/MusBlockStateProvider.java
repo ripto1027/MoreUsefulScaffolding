@@ -18,7 +18,7 @@ public class MusBlockStateProvider extends BlockStateProvider {
     @Override
     protected void registerStatesAndModels() {
         ModelFile stable = models()
-                .withExistingParent("scaff", ResourceLocation.parse("minecraft:block/scaffolding_stable"))
+                .withExistingParent("enhanced_scaffolding", ResourceLocation.parse("minecraft:block/scaffolding_stable"))
                 .renderType("cutout")
                 .texture("particle", ResourceLocation.parse("minecraft:block/scaffolding_top"))
                 .texture("top", ResourceLocation.parse("minecraft:block/scaffolding_top"))
@@ -26,7 +26,7 @@ public class MusBlockStateProvider extends BlockStateProvider {
                 .texture("bottom", ResourceLocation.parse("minecraft:block/scaffolding_bottom"));
 
         ModelFile unstable = models()
-                .withExistingParent("scaff_unstable",  ResourceLocation.parse("minecraft:block/scaffolding_unstable"))
+                .withExistingParent("enhanced_scaffolding_unstable",  ResourceLocation.parse("minecraft:block/scaffolding_unstable"))
                 .renderType("cutout")
                 .texture("particle", ResourceLocation.parse("minecraft:block/scaffolding_top"))
                 .texture("top", ResourceLocation.parse("minecraft:block/scaffolding_top"))

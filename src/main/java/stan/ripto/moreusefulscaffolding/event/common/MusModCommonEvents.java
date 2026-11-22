@@ -39,6 +39,6 @@ public class MusModCommonEvents {
 
     @SubscribeEvent
     public static void onCommonSetup(FMLCommonSetupEvent event) {
-        MusNetworks.register();
+        event.enqueueWork(MusNetworks::register);
     }
 }

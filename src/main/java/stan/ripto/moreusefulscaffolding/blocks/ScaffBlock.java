@@ -31,10 +31,11 @@ import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
-import stan.ripto.moreusefulscaffolding.keybind.MusKeyMappings;
-import stan.ripto.moreusefulscaffolding.network.MusNetworks;
-import stan.ripto.moreusefulscaffolding.network.ScaffUsePacket;
+import stan.ripto.moreusefulscaffolding.cap.IMusData;
+import stan.ripto.moreusefulscaffolding.cap.MusCapabilities;
 import stan.ripto.moreusefulscaffolding.util.OnRemoveHook;
+
+import java.util.Optional;
 
 @SuppressWarnings({"NullableProblems", "deprecation", "SpellCheckingInspection"})
 public class ScaffBlock extends Block implements SimpleWaterloggedBlock {
@@ -192,13 +193,22 @@ public class ScaffBlock extends Block implements SimpleWaterloggedBlock {
 
     @Override
     public InteractionResult use(BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hit) {
-        if (level.isClientSide) {
-            if (hand == InteractionHand.MAIN_HAND && MusKeyMappings.MUS.isDown()) {
-                MusNetworks.CHANNEL.sendToServer(new ScaffUsePacket(pos.asLong()));
+        if (!level.isClientSide) {
+            if (hand != InteractionHand.MAIN_HAND || !state.is(this)) return InteractionResult.PASS;
+
+            Optional<IMusData> opCap = player.getCapability(MusCapabilities.MUS).resolve();
+            if (opCap.isEmpty()) return InteractionResult.PASS;
+
+            IMusData cap = opCap.get();
+            if (cap.getDown()) {
+                level.destroyBlock(pos, true);
                 return InteractionResult.SUCCESS;
             }
+
+            return InteractionResult.PASS;
         }
-        return InteractionResult.PASS;
+
+        return InteractionResult.SUCCESS;
     }
 
     @Override
