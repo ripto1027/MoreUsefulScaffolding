@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "enhanced_scaffolding",
+  "key": {
+    "#": {
+      "item": "minecraft:scaffolding"
+    },
+    "$": {
+      "item": "minecraft:obsidian"
+    }
+  },
+  "pattern": [
+    "###",
+    "#$#",
+    "###"
+  ],
+  "result": {
+    "item": "moreusefulscaffolding:enhanced_scaffolding"
+  },
+  "show_notification": true
+}
