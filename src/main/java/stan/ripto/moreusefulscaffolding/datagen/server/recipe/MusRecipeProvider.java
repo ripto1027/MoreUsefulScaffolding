@@ -19,7 +19,6 @@ public class MusRecipeProvider extends RecipeProvider {
     @Override
     protected void buildRecipes(Consumer<FinishedRecipe> writer) {
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, MusBlocks.SCAFF.get(), 6)
-                .group("enhanced_scaffolding")
                 .define('#', Items.SCAFFOLDING)
                 .define('$', Items.OBSIDIAN)
                 .pattern("#$#")
