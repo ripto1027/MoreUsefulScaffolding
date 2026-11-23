@@ -13,6 +13,7 @@ public class EnUsProvider extends LanguageProvider {
     @Override
     protected void addTranslations() {
         addBlock(MusBlocks.SCAFF, "Enhanced Scaffolding");
+        add("creativetabs.moreusefulscaffolding.name", "More Useful Scaffolding");
         add("key.moreusefulscaffolding.name", "Remove Enhanced Scaffolding");
         add("key.moreusefulscaffolding.category", "More Useful Scaffolding");
     }

@@ -18,13 +18,13 @@ public class MusRecipeProvider extends RecipeProvider {
     @SuppressWarnings("NullableProblems")
     @Override
     protected void buildRecipes(Consumer<FinishedRecipe> writer) {
-        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, MusBlocks.SCAFF.get())
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, MusBlocks.SCAFF.get(), 6)
                 .group("enhanced_scaffolding")
                 .define('#', Items.SCAFFOLDING)
                 .define('$', Items.OBSIDIAN)
-                .pattern("###")
                 .pattern("#$#")
-                .pattern("###")
+                .pattern("# #")
+                .pattern("# #")
                 .unlockedBy(getHasName(Items.SCAFFOLDING), has(Items.SCAFFOLDING))
                 .save(writer);
     }

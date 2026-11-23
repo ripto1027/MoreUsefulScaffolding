@@ -13,6 +13,7 @@ public class JaJpProvider extends LanguageProvider {
     @Override
     protected void addTranslations() {
         addBlock(MusBlocks.SCAFF, "強化足場");
+        add("creativetabs.moreusefulscaffolding.name", "More Useful Scaffolding");
         add("key.moreusefulscaffolding.name", "強化足場を壊す");
         add("key.moreusefulscaffolding.category", "More Useful Scaffolding");
     }

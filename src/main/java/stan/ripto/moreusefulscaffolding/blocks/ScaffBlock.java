@@ -1,5 +1,6 @@
 package stan.ripto.moreusefulscaffolding.blocks;
 
+import it.unimi.dsi.fastutil.longs.LongArrayFIFOQueue;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.server.level.ServerLevel;
@@ -33,11 +34,12 @@ import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
 import stan.ripto.moreusefulscaffolding.cap.IMusData;
 import stan.ripto.moreusefulscaffolding.cap.MusCapabilities;
-import stan.ripto.moreusefulscaffolding.util.OnRemoveHook;
+import stan.ripto.moreusefulscaffolding.util.ScaffoldingFinder;
+import stan.ripto.moreusefulscaffolding.util.ScaffoldingTasks;
 
 import java.util.Optional;
 
-@SuppressWarnings({"NullableProblems", "deprecation", "SpellCheckingInspection"})
+@SuppressWarnings({"NullableProblems", "deprecation"})
 public class ScaffBlock extends Block implements SimpleWaterloggedBlock {
     private static final Properties SCAFF_PROPS = BlockBehaviour.Properties.of()
             .mapColor(MapColor.SAND)
@@ -55,25 +57,22 @@ public class ScaffBlock extends Block implements SimpleWaterloggedBlock {
     public static final IntegerProperty DISTANCE = IntegerProperty.create("scaff_distance", 0, STABILITY_MAX_DISTANCE);
     public static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
     public static final BooleanProperty BOTTOM = BlockStateProperties.BOTTOM;
-    public static final BooleanProperty BROKEN = BooleanProperty.create("broken");
 
+    private static final VoxelShape TOP = Block.box(0.0D, 14.0D, 0.0D, 16.0D, 16.0D, 16.0D);
     private static final VoxelShape STABLE_SHAPE;
     private static final VoxelShape UNSTABLE_SHAPE;
-    private static final VoxelShape UNSTABLE_SHAPE_BOTTOM = Block.box(0.0D, 0.0D, 0.0D, 16.0D, 2.0D, 16.0D);
-    private static final VoxelShape BELOW_BLOCK = Shapes.block().move(0.0D, -1.0D, 0.0D);
     static {
-        VoxelShape voxelshape = Block.box(0.0D, 14.0D, 0.0D, 16.0D, 16.0D, 16.0D);
         VoxelShape voxelshape1 = Block.box(0.0D, 0.0D, 0.0D, 2.0D, 16.0D, 2.0D);
         VoxelShape voxelshape2 = Block.box(14.0D, 0.0D, 0.0D, 16.0D, 16.0D, 2.0D);
         VoxelShape voxelshape3 = Block.box(0.0D, 0.0D, 14.0D, 2.0D, 16.0D, 16.0D);
         VoxelShape voxelshape4 = Block.box(14.0D, 0.0D, 14.0D, 16.0D, 16.0D, 16.0D);
-        STABLE_SHAPE = Shapes.or(voxelshape, voxelshape1, voxelshape2, voxelshape3, voxelshape4);
+        STABLE_SHAPE = Shapes.or(TOP, voxelshape1, voxelshape2, voxelshape3, voxelshape4);
 
         VoxelShape voxelshape5 = Block.box(0.0D, 0.0D, 0.0D, 2.0D, 2.0D, 16.0D);
         VoxelShape voxelshape6 = Block.box(14.0D, 0.0D, 0.0D, 16.0D, 2.0D, 16.0D);
         VoxelShape voxelshape7 = Block.box(0.0D, 0.0D, 14.0D, 16.0D, 2.0D, 16.0D);
         VoxelShape voxelshape8 = Block.box(0.0D, 0.0D, 0.0D, 16.0D, 2.0D, 2.0D);
-        UNSTABLE_SHAPE = Shapes.or(UNSTABLE_SHAPE_BOTTOM, STABLE_SHAPE, voxelshape6, voxelshape5, voxelshape8, voxelshape7);
+        UNSTABLE_SHAPE = Shapes.or(STABLE_SHAPE, voxelshape6, voxelshape5, voxelshape8, voxelshape7);
     }
 
     public ScaffBlock() {
@@ -82,14 +81,13 @@ public class ScaffBlock extends Block implements SimpleWaterloggedBlock {
         BlockState defaultState = this.stateDefinition.any()
                 .setValue(DISTANCE, STABILITY_MAX_DISTANCE)
                 .setValue(WATERLOGGED, false)
-                .setValue(BOTTOM, false)
-                .setValue(BROKEN, false);
+                .setValue(BOTTOM, false);
         this.registerDefaultState(defaultState);
     }
 
     @Override
     protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
-        builder.add(DISTANCE, WATERLOGGED, BOTTOM, BROKEN);
+        builder.add(DISTANCE, WATERLOGGED, BOTTOM);
     }
 
     @Override
@@ -118,8 +116,7 @@ public class ScaffBlock extends Block implements SimpleWaterloggedBlock {
         return this.defaultBlockState()
                 .setValue(WATERLOGGED, level.getFluidState(blockpos).getType() == Fluids.WATER)
                 .setValue(DISTANCE, i)
-                .setValue(BOTTOM, this.isBottom(level, blockpos, i))
-                .setValue(BROKEN, false);
+                .setValue(BOTTOM, this.isBottom(level, blockpos, i));
     }
 
     @Override
@@ -151,11 +148,6 @@ public class ScaffBlock extends Block implements SimpleWaterloggedBlock {
 
     @Override
     public void tick(BlockState state, ServerLevel level, BlockPos pos, RandomSource rand) {
-        if (state.getValue(BROKEN)) {
-            level.destroyBlock(pos, true);
-            return;
-        }
-
         int i = getDistance(level, pos);
         BlockState blockstate = state.setValue(DISTANCE, i).setValue(BOTTOM, this.isBottom(level, pos, i));
         if (blockstate.getValue(DISTANCE) == STABILITY_MAX_DISTANCE) {
@@ -175,11 +167,11 @@ public class ScaffBlock extends Block implements SimpleWaterloggedBlock {
     @Override
     public VoxelShape getCollisionShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
         if (state.getValue(BOTTOM)) {
-            return Shapes.block();
+            return TOP;
         } else if (context.isAbove(Shapes.block(), pos, true) && !context.isDescending()) {
             return STABLE_SHAPE;
         }
-        return state.getValue(DISTANCE) != 0 && context.isAbove(BELOW_BLOCK, pos, true) ? UNSTABLE_SHAPE_BOTTOM : Shapes.empty();
+        return Shapes.empty();
     }
 
     @Override
@@ -193,7 +185,7 @@ public class ScaffBlock extends Block implements SimpleWaterloggedBlock {
 
     @Override
     public InteractionResult use(BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hit) {
-        if (!level.isClientSide) {
+        if (level instanceof ServerLevel serverLevel) {
             if (hand != InteractionHand.MAIN_HAND || !state.is(this)) return InteractionResult.PASS;
 
             Optional<IMusData> opCap = player.getCapability(MusCapabilities.MUS).resolve();
@@ -201,6 +193,13 @@ public class ScaffBlock extends Block implements SimpleWaterloggedBlock {
 
             IMusData cap = opCap.get();
             if (cap.getDown()) {
+                LongArrayFIFOQueue found = ScaffoldingFinder.find(pos.asLong(), serverLevel);
+
+                if (!found.isEmpty()) {
+                    ScaffoldingTasks.Task task = new ScaffoldingTasks.Task(pos, found, serverLevel);
+                    ScaffoldingTasks.putTask(player.getUUID(), task);
+                }
+
                 level.destroyBlock(pos, true);
                 return InteractionResult.SUCCESS;
             }
@@ -209,36 +208,6 @@ public class ScaffBlock extends Block implements SimpleWaterloggedBlock {
         }
 
         return InteractionResult.SUCCESS;
-    }
-
-    @Override
-    public void onRemove(BlockState state, Level level, BlockPos pos, BlockState newState, boolean movedByPiston) {
-        super.onRemove(state, level, pos, newState, movedByPiston);
-
-        if (!level.isClientSide && !state.is(newState.getBlock())) {
-            int old = state.getValue(DISTANCE);
-
-            OnRemoveHook hook = (x, y) -> true;
-            if (old != 0) {
-                hook = (x, y) -> x < y;
-            }
-
-            for (Direction direction : Direction.values()) {
-                if (direction == Direction.DOWN) continue;
-
-                BlockPos next = pos.relative(direction);
-                BlockState nextState = level.getBlockState(next);
-
-                if (nextState.is(this) && hook.test(old, nextState.getValue(DISTANCE))) {
-                    level.setBlock(
-                        next,
-                        nextState.setValue(BROKEN, true),
-                        3
-                    );
-                    level.scheduleTick(next, this, TICK_DELAY);
-                }
-            }
-        }
     }
 
     public static int getDistance(BlockGetter level, BlockPos pos) {

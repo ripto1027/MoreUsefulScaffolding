@@ -20,18 +20,18 @@ public class MusBlockStateProvider extends BlockStateProvider {
         ModelFile stable = models()
                 .withExistingParent("enhanced_scaffolding", ResourceLocation.parse("minecraft:block/scaffolding_stable"))
                 .renderType("cutout")
-                .texture("particle", ResourceLocation.parse("minecraft:block/scaffolding_top"))
-                .texture("top", ResourceLocation.parse("minecraft:block/scaffolding_top"))
-                .texture("side", ResourceLocation.parse("minecraft:block/scaffolding_side"))
-                .texture("bottom", ResourceLocation.parse("minecraft:block/scaffolding_bottom"));
+                .texture("particle", modLoc("block/enhanced_scaffolding_top"))
+                .texture("top", modLoc("block/enhanced_scaffolding_top"))
+                .texture("side", modLoc("block/enhanced_scaffolding_side"))
+                .texture("bottom", modLoc("block/enhanced_scaffolding_bottom"));
 
         ModelFile unstable = models()
                 .withExistingParent("enhanced_scaffolding_unstable",  ResourceLocation.parse("minecraft:block/scaffolding_unstable"))
                 .renderType("cutout")
-                .texture("particle", ResourceLocation.parse("minecraft:block/scaffolding_top"))
-                .texture("top", ResourceLocation.parse("minecraft:block/scaffolding_top"))
-                .texture("side", ResourceLocation.parse("minecraft:block/scaffolding_side"))
-                .texture("bottom", ResourceLocation.parse("minecraft:block/scaffolding_bottom"));
+                .texture("particle", modLoc("block/enhanced_scaffolding_top"))
+                .texture("top", modLoc("block/enhanced_scaffolding_top"))
+                .texture("side", modLoc("block/enhanced_scaffolding_side"))
+                .texture("bottom", modLoc("block/enhanced_scaffolding_bottom"));
 
         getVariantBuilder(MusBlocks.SCAFF.get()).forAllStates(state ->
             ConfiguredModel.builder()

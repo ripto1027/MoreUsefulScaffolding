@@ -13,8 +13,11 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 import stan.ripto.moreusefulscaffolding.blocks.MusBlocks;
 import stan.ripto.moreusefulscaffolding.blocks.ScaffBlock;
+import stan.ripto.moreusefulscaffolding.cap.IMusData;
+import stan.ripto.moreusefulscaffolding.cap.MusCapabilities;
 
 import javax.annotation.Nullable;
+import java.util.Optional;
 
 public class ScaffBlockItem extends BlockItem {
     public ScaffBlockItem() {
@@ -27,19 +30,21 @@ public class ScaffBlockItem extends BlockItem {
         Level level = context.getLevel();
         BlockState blockstate = level.getBlockState(blockpos);
         Block block = this.getBlock();
+        Player player = context.getPlayer();
         if (!blockstate.is(block)) {
-            if (ScaffBlock.getDistance(level, blockpos) == ScaffBlock.STABILITY_MAX_DISTANCE) {
-                for (Direction direction : Direction.Plane.HORIZONTAL) {
-                    if (level.getBlockState(blockpos.relative(direction)).is(MusBlocks.SCAFF.get())) {
-                        return null;
-                    }
-                }
-            }
-            return context;
+            if (player == null) return context;
+
+            Optional<IMusData> optionalData = player.getCapability(MusCapabilities.MUS).resolve();
+            if (optionalData.isEmpty()) return context;
+
+            IMusData data = optionalData.get();
+            return data.getDown() ? null : context;
         } else {
             Direction direction;
             if (context.isSecondaryUseActive()) {
                 direction = context.isInside() ? context.getClickedFace().getOpposite() : context.getClickedFace();
+            } else if (player != null && !player.onGround()) {
+                direction = Direction.UP;
             } else {
                 direction = context.getClickedFace() == Direction.UP ? context.getHorizontalDirection() : Direction.UP;
             }
@@ -49,7 +54,7 @@ public class ScaffBlockItem extends BlockItem {
 
             while(i < ScaffBlock.STABILITY_MAX_DISTANCE) {
                 if (!level.isClientSide && !level.isInWorldBounds(blockpos$mutableblockpos)) {
-                    Player player = context.getPlayer();
+                    player = context.getPlayer();
                     int j = level.getMaxBuildHeight();
                     if (player instanceof ServerPlayer && blockpos$mutableblockpos.getY() >= j) {
                         ((ServerPlayer)player).sendSystemMessage(Component.translatable("build.tooHigh", j - 1).withStyle(ChatFormatting.RED), true);

@@ -7,6 +7,7 @@ import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import org.slf4j.Logger;
 import stan.ripto.moreusefulscaffolding.blocks.MusBlocks;
 import stan.ripto.moreusefulscaffolding.items.MusItems;
+import stan.ripto.moreusefulscaffolding.tab.MusTabs;
 
 @Mod(MoreUsefulScaffolding.MODID)
 public class MoreUsefulScaffolding {
@@ -18,5 +19,6 @@ public class MoreUsefulScaffolding {
         IEventBus modBus = context.getModEventBus();
         MusBlocks.register(modBus);
         MusItems.register(modBus);
+        MusTabs.register(modBus);
     }
 }

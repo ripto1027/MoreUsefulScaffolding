@@ -3,6 +3,7 @@ package stan.ripto.moreusefulscaffolding.network;
 import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraftforge.network.NetworkEvent;
+import net.minecraftforge.network.PacketDistributor;
 import stan.ripto.moreusefulscaffolding.cap.MusCapabilities;
 
 import java.util.function.Supplier;
@@ -30,6 +31,11 @@ public class DownTogglePacket {
 
             player.getCapability(MusCapabilities.MUS)
                     .ifPresent(data -> data.setDown(packet.down));
+
+            MusNetworks.CHANNEL.send(
+                    PacketDistributor.PLAYER.with(() -> player),
+                    new DownSyncPacket(packet.down)
+            );
         });
         context.setPacketHandled(true);
     }
