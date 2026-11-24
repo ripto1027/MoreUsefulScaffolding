@@ -35,23 +35,27 @@ public class ScaffoldingTasks {
         private final BlockPos.MutableBlockPos pos = new BlockPos.MutableBlockPos();
 
         public Task(BlockPos parent, LongArrayFIFOQueue found, ServerLevel level) {
-            this.parent = parent;
+            this.parent = parent.immutable();
             this.found = found;
             this.level = level;
         }
 
         public boolean tick() {
             this.pos.set(this.found.dequeueLong());
-            this.level.removeBlock(this.pos, false);
-            ItemEntity item = new ItemEntity(
-                    this.level,
-                    this.parent.getX(),
-                    this.parent.getY(),
-                    this.parent.getZ(),
-                    new ItemStack(MusBlocks.SCAFF.get())
-            );
-            item.setDefaultPickUpDelay();
-            this.level.addFreshEntity(item);
+            boolean removed = this.level.removeBlock(this.pos, false);
+
+            if (removed) {
+                ItemEntity item = new ItemEntity(
+                        this.level,
+                        this.parent.getX() + 0.5D,
+                        this.parent.getY(),
+                        this.parent.getZ() + 0.5D,
+                        new ItemStack(MusBlocks.SCAFF.get())
+                );
+                item.setDefaultPickUpDelay();
+                this.level.addFreshEntity(item);
+            }
+
             return this.found.isEmpty();
         }
     }

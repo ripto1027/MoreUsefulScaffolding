@@ -3,7 +3,6 @@ package stan.ripto.moreusefulscaffolding.tab;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.CreativeModeTab;
-import net.minecraft.world.item.ItemStack;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.registries.DeferredRegister;
 import stan.ripto.moreusefulscaffolding.MoreUsefulScaffolding;
@@ -17,7 +16,7 @@ public class MusTabs {
                 MoreUsefulScaffolding.MODID,
                 () -> CreativeModeTab.builder()
                         .title(Component.translatable("creativetabs.moreusefulscaffolding.name"))
-                        .icon(() -> new ItemStack(MusItems.SCAFF.get()))
+                        .icon(MusItems.SCAFF.get()::getDefaultInstance)
                         .displayItems((param, output) -> output.accept(MusItems.SCAFF.get()))
                         .build()
         );

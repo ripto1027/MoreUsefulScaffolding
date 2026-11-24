@@ -10,6 +10,14 @@ import stan.ripto.moreusefulscaffolding.blocks.MusBlocks;
 import stan.ripto.moreusefulscaffolding.blocks.ScaffBlock;
 
 public class ScaffoldingFinder {
+    private static final Direction[] DIRECTIONS = {
+            Direction.UP,
+            Direction.NORTH,
+            Direction.SOUTH,
+            Direction.EAST,
+            Direction.WEST
+    };
+
     public static LongArrayFIFOQueue find(long parentPosLong, ServerLevel level) {
         BlockPos.MutableBlockPos pos = new BlockPos.MutableBlockPos();
 
@@ -27,9 +35,7 @@ public class ScaffoldingFinder {
             int cy = BlockPos.getY(current);
             int cz = BlockPos.getZ(current);
 
-            for (Direction direction : Direction.values()) {
-                if (direction == Direction.DOWN) continue;
-
+            for (Direction direction : DIRECTIONS) {
                 int x = cx + direction.getStepX();
                 int y = cy + direction.getStepY();
                 int z = cz + direction.getStepZ();

@@ -42,12 +42,12 @@ import java.util.Optional;
 @SuppressWarnings({"NullableProblems", "deprecation"})
 public class ScaffBlock extends Block implements SimpleWaterloggedBlock {
     private static final Properties SCAFF_PROPS = BlockBehaviour.Properties.of()
-            .mapColor(MapColor.SAND)
+            .mapColor(MapColor.TERRACOTTA_RED)
             .noCollission()
-            .sound(SoundType.SCAFFOLDING)
+            .sound(SoundType.COPPER)
             .dynamicShape()
             .isValidSpawn((state, world, pos, entity) -> false)
-            .pushReaction(PushReaction.DESTROY)
+            .pushReaction(PushReaction.BLOCK)
             .isRedstoneConductor((state, world, pos) -> false)
             .strength(50F, 6000F);
 
@@ -185,14 +185,14 @@ public class ScaffBlock extends Block implements SimpleWaterloggedBlock {
 
     @Override
     public InteractionResult use(BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hit) {
-        if (level instanceof ServerLevel serverLevel) {
-            if (hand != InteractionHand.MAIN_HAND || !state.is(this)) return InteractionResult.PASS;
+        if (hand != InteractionHand.MAIN_HAND || !state.is(this)) return InteractionResult.PASS;
 
-            Optional<IMusData> opCap = player.getCapability(MusCapabilities.MUS).resolve();
-            if (opCap.isEmpty()) return InteractionResult.PASS;
+        Optional<IMusData> opCap = player.getCapability(MusCapabilities.MUS).resolve();
+        if (opCap.isEmpty()) return InteractionResult.PASS;
 
-            IMusData cap = opCap.get();
-            if (cap.getDown()) {
+        IMusData cap = opCap.get();
+        if (cap.getDown()) {
+            if (level instanceof ServerLevel serverLevel) {
                 LongArrayFIFOQueue found = ScaffoldingFinder.find(pos.asLong(), serverLevel);
 
                 if (!found.isEmpty()) {
@@ -201,13 +201,11 @@ public class ScaffBlock extends Block implements SimpleWaterloggedBlock {
                 }
 
                 level.destroyBlock(pos, true);
-                return InteractionResult.SUCCESS;
             }
-
-            return InteractionResult.PASS;
+            return InteractionResult.SUCCESS;
         }
 
-        return InteractionResult.SUCCESS;
+        return InteractionResult.PASS;
     }
 
     public static int getDistance(BlockGetter level, BlockPos pos) {

@@ -54,10 +54,9 @@ public class ScaffBlockItem extends BlockItem {
 
             while(i < ScaffBlock.STABILITY_MAX_DISTANCE) {
                 if (!level.isClientSide && !level.isInWorldBounds(blockpos$mutableblockpos)) {
-                    player = context.getPlayer();
                     int j = level.getMaxBuildHeight();
-                    if (player instanceof ServerPlayer && blockpos$mutableblockpos.getY() >= j) {
-                        ((ServerPlayer)player).sendSystemMessage(Component.translatable("build.tooHigh", j - 1).withStyle(ChatFormatting.RED), true);
+                    if (player instanceof ServerPlayer serverPlayer && blockpos$mutableblockpos.getY() >= j) {
+                        (serverPlayer).sendSystemMessage(Component.translatable("build.tooHigh", j - 1).withStyle(ChatFormatting.RED), true);
                     }
                     break;
                 }
