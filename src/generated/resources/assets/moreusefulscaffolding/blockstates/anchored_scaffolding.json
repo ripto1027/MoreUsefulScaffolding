@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "moreusefulscaffolding:block/anchored_scaffolding"
+    }
+  }
+}

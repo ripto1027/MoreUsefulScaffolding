@@ -109,9 +109,9 @@ public class ScaffBlock extends Block implements SimpleWaterloggedBlock {
     }
 
     @Override
-    public BlockState getStateForPlacement(BlockPlaceContext pContext) {
-        BlockPos blockpos = pContext.getClickedPos();
-        Level level = pContext.getLevel();
+    public BlockState getStateForPlacement(BlockPlaceContext context) {
+        BlockPos blockpos = context.getClickedPos();
+        Level level = context.getLevel();
         int i = getDistance(level, blockpos);
         return this.defaultBlockState()
                 .setValue(WATERLOGGED, level.getFluidState(blockpos).getType() == Fluids.WATER)
@@ -166,10 +166,12 @@ public class ScaffBlock extends Block implements SimpleWaterloggedBlock {
 
     @Override
     public VoxelShape getCollisionShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
-        if (state.getValue(BOTTOM)) {
-            return TOP;
-        } else if (context.isAbove(Shapes.block(), pos, true) && !context.isDescending()) {
-            return STABLE_SHAPE;
+        if (context.isAbove(Shapes.block(), pos, true)) {
+            if (state.getValue(BOTTOM)) {
+                return UNSTABLE_SHAPE;
+            } else if (!context.isDescending()) {
+                return STABLE_SHAPE;
+            }
         }
         return Shapes.empty();
     }
@@ -185,43 +187,42 @@ public class ScaffBlock extends Block implements SimpleWaterloggedBlock {
 
     @Override
     public InteractionResult use(BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hit) {
-        if (hand != InteractionHand.MAIN_HAND || !state.is(this)) return InteractionResult.PASS;
+        if (hand != InteractionHand.MAIN_HAND) return InteractionResult.PASS;
 
         Optional<IMusData> opCap = player.getCapability(MusCapabilities.MUS).resolve();
         if (opCap.isEmpty()) return InteractionResult.PASS;
 
         IMusData cap = opCap.get();
-        if (cap.getDown()) {
-            if (level instanceof ServerLevel serverLevel) {
-                LongArrayFIFOQueue found = ScaffoldingFinder.find(pos.asLong(), serverLevel);
+        if (!cap.getDown()) return InteractionResult.PASS;
 
-                if (!found.isEmpty()) {
-                    ScaffoldingTasks.Task task = new ScaffoldingTasks.Task(pos, found, serverLevel);
-                    ScaffoldingTasks.putTask(player.getUUID(), task);
-                }
+        if (level instanceof ServerLevel serverLevel) {
+            LongArrayFIFOQueue found = ScaffoldingFinder.find(pos.asLong(), serverLevel);
 
-                level.destroyBlock(pos, true);
+            if (!found.isEmpty()) {
+                ScaffoldingTasks.Task task = new ScaffoldingTasks.Task(pos, found, serverLevel, !player.isCreative());
+                ScaffoldingTasks.putTask(player.getUUID(), task);
             }
-            return InteractionResult.SUCCESS;
+
+            serverLevel.destroyBlock(pos, !player.isCreative());
         }
 
-        return InteractionResult.PASS;
+        return InteractionResult.sidedSuccess(level.isClientSide);
     }
 
     public static int getDistance(BlockGetter level, BlockPos pos) {
         BlockPos.MutableBlockPos blockpos$mutableblockpos = pos.mutable().move(Direction.DOWN);
-        BlockState blockstate = level.getBlockState(blockpos$mutableblockpos);
+        BlockState parent = level.getBlockState(blockpos$mutableblockpos);
         int i = STABILITY_MAX_DISTANCE;
-        if (blockstate.is(MusBlocks.SCAFF.get())) {
-            i = blockstate.getValue(DISTANCE);
-        } else if (blockstate.isFaceSturdy(level, blockpos$mutableblockpos, Direction.UP)) {
+        if (parent.is(MusBlocks.SCAFF.get())) {
+            i = parent.getValue(DISTANCE);
+        } else if (parent.isFaceSturdy(level, blockpos$mutableblockpos, Direction.UP)) {
             return 0;
         }
 
         for(Direction direction : Direction.Plane.HORIZONTAL) {
-            BlockState blockstate1 = level.getBlockState(blockpos$mutableblockpos.setWithOffset(pos, direction));
-            if (blockstate1.is(MusBlocks.SCAFF.get())) {
-                i = Math.min(i, blockstate1.getValue(DISTANCE) + 1);
+            BlockState moved = level.getBlockState(blockpos$mutableblockpos.setWithOffset(pos, direction));
+            if (moved.is(MusBlocks.SCAFF.get())) {
+                i = Math.min(i, moved.getValue(DISTANCE) + 1);
                 if (i == 1) {
                     break;
                 }

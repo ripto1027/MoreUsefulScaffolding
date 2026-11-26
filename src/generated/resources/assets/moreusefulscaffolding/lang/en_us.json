@@ -1,6 +1,7 @@
 {
+  "block.moreusefulscaffolding.anchored_scaffolding": "Anchored Scaffolding",
   "block.moreusefulscaffolding.enhanced_scaffolding": "Enhanced Scaffolding",
   "creativetabs.moreusefulscaffolding.name": "More Useful Scaffolding",
   "key.moreusefulscaffolding.category": "More Useful Scaffolding",
-  "key.moreusefulscaffolding.name": "Remove Enhanced Scaffolding"
+  "key.moreusefulscaffolding.name": "Remove the scaffolding block added by this mod"
 }

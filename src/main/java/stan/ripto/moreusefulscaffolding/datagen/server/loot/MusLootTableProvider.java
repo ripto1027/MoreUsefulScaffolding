@@ -25,6 +25,7 @@ public class MusLootTableProvider {
         @Override
         protected void generate() {
             dropSelf(MusBlocks.SCAFF.get());
+            dropSelf(MusBlocks.ANCHOR.get());
         }
 
         @SuppressWarnings("NullableProblems")

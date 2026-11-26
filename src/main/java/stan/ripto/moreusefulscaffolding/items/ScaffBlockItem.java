@@ -26,19 +26,19 @@ public class ScaffBlockItem extends BlockItem {
 
     @Nullable
     public BlockPlaceContext updatePlacementContext(BlockPlaceContext context) {
-        BlockPos blockpos = context.getClickedPos();
+        BlockPos clickedPos = context.getClickedPos();
         Level level = context.getLevel();
-        BlockState blockstate = level.getBlockState(blockpos);
+        BlockState clickedState = level.getBlockState(clickedPos);
         Block block = this.getBlock();
         Player player = context.getPlayer();
-        if (!blockstate.is(block)) {
+        if (!clickedState.is(block) && !clickedState.is(MusBlocks.ANCHOR.get())) {
             if (player == null) return context;
 
-            Optional<IMusData> optionalData = player.getCapability(MusCapabilities.MUS).resolve();
-            if (optionalData.isEmpty()) return context;
+            Optional<IMusData> optional = player.getCapability(MusCapabilities.MUS).resolve();
+            if (optional.isEmpty()) return context;
 
-            IMusData data = optionalData.get();
-            return data.getDown() ? null : context;
+            IMusData cap = optional.get();
+            return cap.getDown() ? null : context;
         } else {
             Direction direction;
             if (context.isSecondaryUseActive()) {
@@ -50,20 +50,20 @@ public class ScaffBlockItem extends BlockItem {
             }
 
             int i = 0;
-            BlockPos.MutableBlockPos blockpos$mutableblockpos = blockpos.mutable().move(direction);
+            BlockPos.MutableBlockPos blockpos$mutableblockpos = clickedPos.mutable().move(direction);
 
             while(i < ScaffBlock.STABILITY_MAX_DISTANCE) {
                 if (!level.isClientSide && !level.isInWorldBounds(blockpos$mutableblockpos)) {
                     int j = level.getMaxBuildHeight();
                     if (player instanceof ServerPlayer serverPlayer && blockpos$mutableblockpos.getY() >= j) {
-                        (serverPlayer).sendSystemMessage(Component.translatable("build.tooHigh", j - 1).withStyle(ChatFormatting.RED), true);
+                        serverPlayer.sendSystemMessage(Component.translatable("build.tooHigh", j - 1).withStyle(ChatFormatting.RED), true);
                     }
                     break;
                 }
 
-                blockstate = level.getBlockState(blockpos$mutableblockpos);
-                if (!blockstate.is(this.getBlock())) {
-                    if (blockstate.canBeReplaced(context)) {
+                clickedState = level.getBlockState(blockpos$mutableblockpos);
+                if (!clickedState.is(this.getBlock()) && !clickedState.is(MusBlocks.ANCHOR.get())) {
+                    if (clickedState.canBeReplaced(context)) {
                         return BlockPlaceContext.at(context, blockpos$mutableblockpos, direction);
                     }
                     break;

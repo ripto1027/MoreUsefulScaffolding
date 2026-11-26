@@ -5,9 +5,13 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.item.ItemStack;
-import stan.ripto.moreusefulscaffolding.blocks.MusBlocks;
+import stan.ripto.moreusefulscaffolding.items.MusItems;
 
-import java.util.*;
+import java.util.ArrayDeque;
+import java.util.HashMap;
+import java.util.Map;
+import java.util.Queue;
+import java.util.UUID;
 
 public class ScaffoldingTasks {
     public static final Map<UUID, Queue<Task>> TASK_MAP = new HashMap<>();
@@ -32,25 +36,27 @@ public class ScaffoldingTasks {
         private final BlockPos parent;
         private final LongArrayFIFOQueue found;
         private final ServerLevel level;
+        private final boolean dropItem;
         private final BlockPos.MutableBlockPos pos = new BlockPos.MutableBlockPos();
 
-        public Task(BlockPos parent, LongArrayFIFOQueue found, ServerLevel level) {
+        public Task(BlockPos parent, LongArrayFIFOQueue found, ServerLevel level, boolean dropItem) {
             this.parent = parent.immutable();
             this.found = found;
             this.level = level;
+            this.dropItem = dropItem;
         }
 
         public boolean tick() {
             this.pos.set(this.found.dequeueLong());
             boolean removed = this.level.removeBlock(this.pos, false);
 
-            if (removed) {
+            if (this.dropItem && removed) {
                 ItemEntity item = new ItemEntity(
                         this.level,
                         this.parent.getX() + 0.5D,
                         this.parent.getY(),
                         this.parent.getZ() + 0.5D,
-                        new ItemStack(MusBlocks.SCAFF.get())
+                        new ItemStack(MusItems.SCAFF.get())
                 );
                 item.setDefaultPickUpDelay();
                 this.level.addFreshEntity(item);

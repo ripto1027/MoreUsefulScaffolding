@@ -25,6 +25,7 @@ public class MusModClientEvents {
     public static void onBuildCreativeModeTabContents(BuildCreativeModeTabContentsEvent event) {
         if (event.getTabKey().equals(CreativeModeTabs.FUNCTIONAL_BLOCKS)) {
             event.accept(MusItems.SCAFF.get());
+            event.accept(MusItems.ANCHOR.get());
         }
     }
 }
