@@ -14,7 +14,11 @@ import java.util.Queue;
 import java.util.UUID;
 
 public class ScaffoldingTasks {
-    public static final Map<UUID, Queue<Task>> TASK_MAP = new HashMap<>();
+    private static final Map<UUID, Queue<Task>> TASK_MAP = new HashMap<>();
+
+    public static boolean isEmpty() {
+        return TASK_MAP.isEmpty();
+    }
 
     public static void putTask(UUID id, Task task) {
         if (!TASK_MAP.containsKey(id)) {
@@ -24,7 +28,6 @@ public class ScaffoldingTasks {
     }
 
     public static void tick(UUID id) {
-        if (TASK_MAP.isEmpty()) return;
         if (!TASK_MAP.containsKey(id)) return;
 
         Queue<Task> tasks = TASK_MAP.get(id);

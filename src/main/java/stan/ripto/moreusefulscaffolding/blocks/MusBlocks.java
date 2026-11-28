@@ -12,7 +12,7 @@ public class MusBlocks {
     public static final DeferredRegister<Block> BLOCKS = DeferredRegister.create(ForgeRegistries.BLOCKS, MoreUsefulScaffolding.MODID);
 
     public static final RegistryObject<ScaffBlock> SCAFF = BLOCKS.register(MusResources.ENHANCED_SCAFFOLDING.normal(), ScaffBlock::new);
-    public static final RegistryObject<AnchorBlock> ANCHOR = BLOCKS.register(MusResources.ANCHOR_SCAFFOLDING.normal(), AnchorBlock::new);
+    public static final RegistryObject<AnchorBlock> ANCHOR = BLOCKS.register(MusResources.ANCHORED_SCAFFOLDING.normal(), AnchorBlock::new);
 
     public static void register(IEventBus bus) {
         BLOCKS.register(bus);

@@ -41,12 +41,13 @@ public class ScaffoldingFinder {
                 int z = cz + direction.getStepZ();
 
                 long next = BlockPos.asLong(x, y , z);
-                if (!visited.add(next)) continue;
+                if (visited.contains(next)) continue;
 
                 pos.set(next);
                 BlockState nextState = level.getBlockState(pos);
                 if (isSkip(currentState, nextState)) continue;
 
+                visited.add(next);
                 queue.enqueue(next);
                 found.enqueue(next);
             }

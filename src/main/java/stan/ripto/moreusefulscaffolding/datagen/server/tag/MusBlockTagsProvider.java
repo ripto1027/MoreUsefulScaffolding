@@ -20,5 +20,9 @@ public class MusBlockTagsProvider extends BlockTagsProvider {
     @Override
     protected void addTags(HolderLookup.Provider provider) {
         tag(BlockTags.CLIMBABLE).add(MusBlocks.SCAFF.get());
+        tag(BlockTags.WITHER_IMMUNE).add(
+                MusBlocks.SCAFF.get(),
+                MusBlocks.ANCHOR.get()
+        );
     }
 }

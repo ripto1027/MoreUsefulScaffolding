@@ -2,7 +2,7 @@ package stan.ripto.moreusefulscaffolding;
 
 public enum MusResources {
     ENHANCED_SCAFFOLDING("enhanced_scaffolding"),
-    ANCHOR_SCAFFOLDING("anchored_scaffolding");
+    ANCHORED_SCAFFOLDING("anchored_scaffolding");
 
     private final String name;
 

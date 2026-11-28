@@ -49,7 +49,7 @@ public class ScaffBlock extends Block implements SimpleWaterloggedBlock {
             .isValidSpawn((state, world, pos, entity) -> false)
             .pushReaction(PushReaction.BLOCK)
             .isRedstoneConductor((state, world, pos) -> false)
-            .strength(50F, 6000F);
+            .strength(50, 6000);
 
     private static final int TICK_DELAY = 1;
 
@@ -58,20 +58,20 @@ public class ScaffBlock extends Block implements SimpleWaterloggedBlock {
     public static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
     public static final BooleanProperty BOTTOM = BlockStateProperties.BOTTOM;
 
-    private static final VoxelShape TOP = Block.box(0.0D, 14.0D, 0.0D, 16.0D, 16.0D, 16.0D);
+    private static final VoxelShape TOP = Block.box(0, 14, 0, 16, 16, 16);
     private static final VoxelShape STABLE_SHAPE;
     private static final VoxelShape UNSTABLE_SHAPE;
     static {
-        VoxelShape voxelshape1 = Block.box(0.0D, 0.0D, 0.0D, 2.0D, 16.0D, 2.0D);
-        VoxelShape voxelshape2 = Block.box(14.0D, 0.0D, 0.0D, 16.0D, 16.0D, 2.0D);
-        VoxelShape voxelshape3 = Block.box(0.0D, 0.0D, 14.0D, 2.0D, 16.0D, 16.0D);
-        VoxelShape voxelshape4 = Block.box(14.0D, 0.0D, 14.0D, 16.0D, 16.0D, 16.0D);
+        VoxelShape voxelshape1 = Block.box(0, 0, 0, 2, 16, 2);
+        VoxelShape voxelshape2 = Block.box(14, 0, 0, 16, 16, 2);
+        VoxelShape voxelshape3 = Block.box(0, 0, 14, 2, 16, 16);
+        VoxelShape voxelshape4 = Block.box(14, 0, 14, 16, 16, 16);
         STABLE_SHAPE = Shapes.or(TOP, voxelshape1, voxelshape2, voxelshape3, voxelshape4);
 
-        VoxelShape voxelshape5 = Block.box(0.0D, 0.0D, 0.0D, 2.0D, 2.0D, 16.0D);
-        VoxelShape voxelshape6 = Block.box(14.0D, 0.0D, 0.0D, 16.0D, 2.0D, 16.0D);
-        VoxelShape voxelshape7 = Block.box(0.0D, 0.0D, 14.0D, 16.0D, 2.0D, 16.0D);
-        VoxelShape voxelshape8 = Block.box(0.0D, 0.0D, 0.0D, 16.0D, 2.0D, 2.0D);
+        VoxelShape voxelshape5 = Block.box(0, 0, 0, 2, 2, 16);
+        VoxelShape voxelshape6 = Block.box(14, 0, 0, 16, 2, 16);
+        VoxelShape voxelshape7 = Block.box(0, 0, 14, 16, 2, 16);
+        VoxelShape voxelshape8 = Block.box(0, 0, 0, 16, 2, 2);
         UNSTABLE_SHAPE = Shapes.or(STABLE_SHAPE, voxelshape6, voxelshape5, voxelshape8, voxelshape7);
     }
 

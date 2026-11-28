@@ -14,6 +14,5 @@ public class MusItemModelProvider extends ItemModelProvider {
     @Override
     protected void registerModels() {
         withExistingParent(MusResources.ENHANCED_SCAFFOLDING.normal(), modLoc("block/" + MusResources.ENHANCED_SCAFFOLDING.normal()));
-        withExistingParent(MusResources.ANCHOR_SCAFFOLDING.normal(), modLoc("block/" + MusResources.ANCHOR_SCAFFOLDING.normal()));
     }
 }

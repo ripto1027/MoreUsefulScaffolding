@@ -1,6 +1,7 @@
 package stan.ripto.moreusefulscaffolding.items;
 
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResultHolder;
 import net.minecraft.world.entity.player.Player;
@@ -29,6 +30,7 @@ public class AnchorBlockItem extends BlockItem {
         Vec3 eye = player.getEyePosition();
         Vec3 look = player.getLookAngle();
         BlockPos pos = BlockPos.containing(eye.add(look.scale(4)));
+        Direction direction = Direction.getNearest(look.x, look.y, look.z);
         BlockPlaceContext context = new BlockPlaceContext(
                 level,
                 player,
@@ -36,7 +38,7 @@ public class AnchorBlockItem extends BlockItem {
                 held,
                 new BlockHitResult(
                         pos.getCenter(),
-                        player.getDirection(),
+                        direction,
                         pos,
                         false
                 )

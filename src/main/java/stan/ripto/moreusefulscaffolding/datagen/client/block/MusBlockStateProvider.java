@@ -283,12 +283,12 @@ public class MusBlockStateProvider extends BlockStateProvider {
         );
 
         ModelFile anchor = models().cubeBottomTop(
-                MusResources.ANCHOR_SCAFFOLDING.normal(),
-                modLoc("block/" + MusResources.ANCHOR_SCAFFOLDING.side()),
-                modLoc("block/" + MusResources.ANCHOR_SCAFFOLDING.top()),
-                modLoc("block/" + MusResources.ANCHOR_SCAFFOLDING.top())
+                MusResources.ANCHORED_SCAFFOLDING.normal(),
+                modLoc("block/" + MusResources.ANCHORED_SCAFFOLDING.side()),
+                modLoc("block/" + MusResources.ANCHORED_SCAFFOLDING.top()),
+                modLoc("block/" + MusResources.ANCHORED_SCAFFOLDING.top())
         );
 
-        simpleBlock(MusBlocks.ANCHOR.get(), anchor);
+        simpleBlockWithItem(MusBlocks.ANCHOR.get(), anchor);
     }
 }

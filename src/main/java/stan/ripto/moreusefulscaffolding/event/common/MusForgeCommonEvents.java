@@ -36,8 +36,10 @@ public class MusForgeCommonEvents {
 
     @SubscribeEvent
     public static void onPlayerTick(TickEvent.PlayerTickEvent event) {
-        if (event.side.isServer()) {
-            ScaffoldingTasks.tick(event.player.getUUID());
+        if (event.phase == TickEvent.Phase.END && event.side.isServer()) {
+            if (!ScaffoldingTasks.isEmpty()) {
+                ScaffoldingTasks.tick(event.player.getUUID());
+            }
         }
     }
 
